@@ -13,7 +13,7 @@
     常规押金: 1000
 
 则有配置
-```json
+```javascript
     {
       "strategy" :{
         "freq":{
@@ -25,7 +25,7 @@
         {
           "configId": 298,    //电费
           "rent": 1.2,
-          "pattern": 'prepaid'
+          "pattern": "prepaid"
         },
         {
           "configId": 299,     //水费
