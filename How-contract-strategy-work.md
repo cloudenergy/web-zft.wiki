@@ -23,28 +23,28 @@
       },
       "expenses":[
         {
-          "configId": x,    //电费
+          "configId": 298,    //电费
           "rent": 1.2
           "pattern": 'prepaid'
         },
         {
-          "configId": x,     //水费
+          "configId": 299,     //水费
           "rent":2
           "pattern": "withRent"
         },
         {
-          "configId": x,    //家电租金
+          "configId": 331,    //家电租金
           "rent":100
           "pattern":"prepaid"
         },
         {
-          "configId": x,    //网费
+          "configId": 332,    //网费
           "rent":10
           "pattern":"1",
           
         },
         {
-          "configId": x,    //押金
+          "configId": 333,    //押金
           "rent":1000
           "pattern":"paidOff",
           
