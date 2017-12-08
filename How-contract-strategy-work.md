@@ -1,5 +1,3 @@
-用于配置合同中的租金策略,租金分为日租和月租,日租和月租的一次付清由于只有一个固定金额就不详细说明了,下面主要针对月租进行说明
-
 现在有如下租费设置
 
     前提：
@@ -15,43 +13,42 @@
     常规押金: 1000
 
 则有配置
-
+```json
     {
-      strategy:{
-        freq:{
-          interval: 6,
-          rent: 1000
+      "strategy" :{
+        "freq":{
+          "pattern": "6",
+          "rent": 1000
         }
       },
-      expenses:[
+      "expenses":[
         {
-          configId: x,    //电费
-          rent: 1.2
-          pattern: 'PREPAY'
+          "configId": x,    //电费
+          "rent": 1.2
+          "pattern": 'prepaid'
         },
         {
-          configId: x,     //水费
-          rent:2
-          pattern:'BILL',
-          interval: -1
+          "configId": x,     //水费
+          "rent":2
+          "pattern": "withRent"
         },
         {
-          configId: x,    //家电租金
-          rent:100
-          pattern:'BILL',
-          interval: 0
+          "configId": x,    //家电租金
+          "rent":100
+          "pattern":"prepaid"
         },
         {
-          configId: x,    //网费
-          rent:10
-          pattern:'BILL',
-          interval: 1
+          "configId": x,    //网费
+          "rent":10
+          "pattern":"1",
+          
         },
         {
-          configId: x,    //押金
-          rent:1000
-          pattern:'BILL',
-          interval: 0
+          "configId": x,    //押金
+          "rent":1000
+          "pattern":"paidOff",
+          
         }
       ]
     }
+```
