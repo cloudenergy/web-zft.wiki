@@ -25,7 +25,7 @@ curl -X POST \
 
 ### create contract
 
-Get one `roomId` from `/projects/100/houses`
+Get one `roomId` from `http://localhost:8000/v1.0/projects/100/houses?houseFormat=SHARE&index=1`
 
 then replace `{{roomID}}` with specific `roomId`
 
